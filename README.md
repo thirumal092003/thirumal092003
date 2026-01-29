@@ -1,22 +1,24 @@
-# 👋 Hi, I'm **Thirumal P**
+#  Hi, I'm **Thirumal P**
 
-### 🚀 *Aspiring Software Developer | AI & Data Science Graduate | Frontend & Python Enthusiast*
+###  *Motivated Fresher - Frontend Development and Backend Development*
 
-Welcome to my GitHub profile! I'm a passionate tech learner with hands-on experience in **Frontend Development**, **Python**, **Machine Learning**, and **Creative Content Creation**. I enjoy building real-world projects, exploring new technologies, and solving meaningful problems.
-
----
-
-## 📍 About Me
-
-* 🎓 **B.Tech - Artificial Intelligence & Data Science** (2021–2025)
-* 🎯 CGPA: **8.8**, No history of arrears
-* 🌍 Based in **Coimbatore, India**
-* 💡 Passionate about **Software Development**, **AI**, **ML**, and **Web Technologies**
-* 📫 Reach me: **[thiru43006@gmail.com](mailto:thiru43006@gmail.com)**
+Motivated fresher with knowledge of frontend development, React, backend programming, and
+SQL. Eager to contribute to scalable web applications while continuously improving technical and
+analytical skills.
 
 ---
 
-## 🛠️ Tech Stack
+## About Me
+
+* **B.Tech - Artificial Intelligence & Data Science** (2021–2025)
+* CGPA: **8.6**, No history of arrears
+* Based in **Chennai, India**
+* Passionate about **Software Development**, **Frontend Development**, **Backend Development**, and **Web Technologies**
+* Reach me: **[thiru43006@gmail.com](mailto:thiru43006@gmail.com)**
+
+---
+
+## Tech Stack
 
 ### **Frontend Development**
 
@@ -24,7 +26,11 @@ Welcome to my GitHub profile! I'm a passionate tech learner with hands-on experi
 
 ### **Backend & Programming**
 
-* Python, Node.js, Django
+* Python, Java
+
+### **Backend & Programming**
+
+* Django
 
 ### **Databases**
 
@@ -36,16 +42,25 @@ Welcome to my GitHub profile! I'm a passionate tech learner with hands-on experi
 
 ---
 
-## 💼 Professional Experience
+## Professional Experience
 
-### **📱 Social Media Manager — Stu-X Academy**
+### **SOFTWARE ENGINEER TRAINER, PUMO TECHNOVATION**
+
+*Aug 2025 – Present, Chennai*
+
+* Technical Trainer – Full Stack Development
+* Delivered hands-on training in HTML, CSS, JavaScript, React, Python,
+Django, and SQL
+
+
+### **Social Media Manager — Stu-X Academy**
 
 *Sep 2024 – Jan 2025, Coimbatore*
 
-* Managed social media content & creatives
-* Enhanced brand presence with strategic planning
+* Managed 3+ social media platforms, increasing audience engagement
+by 25% through consistent content and analytics tracking.
 
-### **📊 Inplant Training — AIDAS Tech**
+### **Inplant Training — AIDAS Tech**
 
 *Tidel Park, Coimbatore*
 
@@ -53,13 +68,28 @@ Welcome to my GitHub profile! I'm a passionate tech learner with hands-on experi
 
 ### **🤖 Internship — Training Trains**
 
-*Erode*
-
-* Learned the fundamentals of Artificial Intelligence
+*Jun 2023 – Jly 2025, Erode*
+* Artificial Intelligence
+Completed AI fundamentals training covering machine learning
+concepts, tools, and real-world use cases.
 
 ---
 
-## 🧪 Projects
+## Projects
+
+### **🔹VEGETABLE MARKET**
+
+* Developed a responsive Vegetable Market website using HTML, CSS, Bootstrap, and JavaScript.
+Implemented dynamic features and ensured cross-device compatibility with a user-friendly UI.
+
+### **🔹TOMATO WEBSITE**
+
+* Built a React-based street food website featuring rolls and popular snacks with a modern,
+responsive design. Focused on component-based architecture and smooth user interactions.
+
+### **🔹TO-DO APPLICATION**
+* Built a task management To-Do application using Django, enabling users to add, update, and
+delete tasks. Focused on backend logic, database operations, and clean application structure.
 
 ### **🔹 Employee Productivity Enhancement — A Data-Driven Approach**
 
@@ -71,7 +101,7 @@ Welcome to my GitHub profile! I'm a passionate tech learner with hands-on experi
 
 ---
 
-## 🏆 Certifications
+## Certifications
 
 * **IBM (Coursera)** — Intro to Web Development (HTML, CSS, JS)
 * **Udemy** — SQL for Data Analytics & BI
@@ -79,36 +109,12 @@ Welcome to my GitHub profile! I'm a passionate tech learner with hands-on experi
 
 ---
 
-## 🥇 Achievements
-
-* **Won First Prize** in Treasure Hunt at Ramakrishna Engineering College (National Level Technical Symposium)
-* Earned cash prize
-
----
-
-## 🎓 Co‑Curricular Activities
-
-* Designed certificates for *Udhayam 2023* at KIT
-* Class Representative (2023–2025)
-* Organized Department Events (2023 & 2024)
-* NSS Volunteer
-* Department President (2024–2025)
-
----
-
-## 🧩 Workshops & Seminars
-
-* *Logical Rivera* — Kumaraguru College of Technology
-* *Paper Presentation* — Ramakrishna Engineering College
-* *AI & IoT Workshop* — SNS College of Engineering
-
----
 
 ## 🔗 Connect with Me
 
-* 💼 LinkedIn: [linkedin.com/in/thirumal-p-5234a9266](https://www.linkedin.com/in/thirumal-p-5234a9266/)
-* 🧑‍💻 GitHub: [github.com/Thirumal2003](https://github.com/Thirumal2003)
+* LinkedIn: [linkedin.com/in/thirumal-p-5234a9266](https://www.linkedin.com/in/thirumal-p-5234a9266/)
+* GitHub: [github.com/thirumal092003/thirumal092003](https://github.com/thirumal092003/thirumal092003)
 
 ---
 
-### ⭐ *Thanks for visiting my profile! Feel free to explore my repositories and connect with me.*
+### *Thanks for visiting my profile! Feel free to explore my repositories and connect with me.*
