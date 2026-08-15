@@ -1,4 +1,4 @@
-<h1 align="center">👋 Hi, I'm Thirumal P</h1>
+<h1 align="center">Hi, I'm Thirumal P</h1>
 
 <h3 align="center">
   🚀 Python Full Stack Developer | React Developer | Software Engineer Trainer
@@ -166,27 +166,6 @@ fake websites using SVM, Random Forest and Logistic Regression.
 KIT – Kalaignarkarunanidhi Institute of Technology<br>
 2021 – 2025 | Coimbatore<br>
 <strong>CGPA: 8.6 / 10</strong>
-</p>
-
-<h2>📊 GitHub Statistics</h2>
-
-<p align="center">
-  <img
-    src="https://github-readme-stats.vercel.app/api?username=thirumal092003&show_icons=true&theme=tokyonight&hide_border=true"
-    height="170"
-  />
-  <img
-    src="https://github-readme-streak-stats.herokuapp.com/?user=thirumal092003&theme=tokyonight&hide_border=true"
-    height="170"
-  />
-</p>
-
-<h2>📈 Most Used Languages</h2>
-
-<p align="center">
-  <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=thirumal092003&layout=compact&theme=tokyonight&hide_border=true"
-  />
 </p>
 
 <hr>
