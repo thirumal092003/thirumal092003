@@ -1,120 +1,210 @@
-#  Hi, I'm **Thirumal P**
+<h1 align="center">👋 Hi, I'm Thirumal P</h1>
 
-###  *Motivated Fresher - Frontend Development and Backend Development*
+<h3 align="center">
+  🚀 Python Full Stack Developer | React Developer | Software Engineer Trainer
+</h3>
 
-Motivated fresher with knowledge of frontend development, React, backend programming, and
-SQL. Eager to contribute to scalable web applications while continuously improving technical and
-analytical skills.
+<p align="center">
+  <a href="https://github.com/thirumal092003">
+    <img src="https://img.shields.io/badge/GitHub-Thirumal092003-181717?style=for-the-badge&logo=github">
+  </a>
+  <a href="https://www.linkedin.com/in/thirumal-p-5234a9266/">
+    <img src="https://img.shields.io/badge/LinkedIn-Thirumal%20P-0A66C2?style=for-the-badge&logo=linkedin">
+  </a>
+  <a href="mailto:thiru43006@gmail.com">
+    <img src="https://img.shields.io/badge/Email-thiru43006-D14836?style=for-the-badge&logo=gmail&logoColor=white">
+  </a>
+</p>
 
----
+<hr>
 
-## About Me
+<h2>👨‍💻 About Me</h2>
 
-* **B.Tech - Artificial Intelligence & Data Science** (2021–2025)
-* CGPA: **8.6**, No history of arrears
-* Based in **Chennai, India**
-* Passionate about **Software Development**, **Frontend Development**, **Backend Development**, and **Web Technologies**
-* Reach me: **[thiru43006@gmail.com](mailto:thiru43006@gmail.com)**
+<p>
+I'm a <strong>Python Full Stack Developer</strong> and
+<strong>Software Engineer Trainer</strong> passionate about building
+responsive, scalable, and user-friendly web applications.
+</p>
 
----
+<ul>
+  <li>🎓 B.Tech – Artificial Intelligence & Data Science</li>
+  <li>⭐ CGPA: 8.6 / 10</li>
+  <li>📍 Chennai, India</li>
+  <li>💼 Software Engineer Trainer at PUMO Technovation</li>
+  <li>🌱 Currently improving my Full Stack Development skills</li>
+  <li>🤖 Interested in Web Development, Backend Development & AI</li>
+</ul>
 
-## Tech Stack
+<h2>🛠️ Technical Skills</h2>
 
-### **Frontend Development**
+<h3>Frontend</h3>
 
-* HTML, CSS, Bootstrap, JavaScript, React
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,bootstrap,js,react">
+</p>
 
-### **Backend & Programming**
+<h3>Backend</h3>
 
-* Python, Java
+<p>
+  <img src="https://skillicons.dev/icons?i=python,django">
+</p>
 
-### **Backend & Programming**
+<p>
+  Python • Django • Django REST Framework • REST APIs
+</p>
 
-* Django
+<h3>Database & Tools</h3>
 
-### **Databases**
+<p>
+  <img src="https://skillicons.dev/icons?i=mysql,mongodb,git,github,vscode,vercel">
+</p>
 
-* SQL, MySQL, MongoDB
+<h2>💼 Experience</h2>
 
-### **Other Skills**
+<h3>👨‍💻 Software Engineer Trainer — PUMO Technovation</h3>
 
-* Leadership, Teamwork, Communication, Creativity, Time Management
+<p>
+  <strong>September 2025 – Present | Chennai</strong>
+</p>
 
----
+<ul>
+  <li>Conducting hands-on Full Stack Development training</li>
+  <li>Teaching HTML, CSS, JavaScript, React, Python, Django and SQL</li>
+  <li>Guiding students through practical development projects</li>
+  <li>Teaching frontend, backend, database and API concepts</li>
+</ul>
 
-## Professional Experience
+<h3>📱 Social Media Manager — Stu-X Academy</h3>
 
-### **SOFTWARE ENGINEER TRAINER, PUMO TECHNOVATION**
+<p>
+  <strong>September 2024 – January 2025 | Coimbatore</strong>
+</p>
 
-*Aug 2025 – Present, Chennai*
+<ul>
+  <li>Managed 3+ social media platforms</li>
+  <li>Increased audience engagement by 25%</li>
+  <li>Tracked content performance using analytics</li>
+</ul>
 
-* Technical Trainer – Full Stack Development
-* Delivered hands-on training in HTML, CSS, JavaScript, React, Python,
-Django, and SQL
+<h2>🚀 Featured Projects</h2>
 
+<table>
+<tr>
+<td width="50%">
 
-### **Social Media Manager — Stu-X Academy**
+<h3>🥕 Vegetable Market</h3>
 
-*Sep 2024 – Jan 2025, Coimbatore*
+<p>
+Responsive vegetable marketplace website built using
+<strong>HTML, CSS, Bootstrap and JavaScript</strong>.
+</p>
 
-* Managed 3+ social media platforms, increasing audience engagement
-by 25% through consistent content and analytics tracking.
+<a href="https://thirumal092003.github.io/vegetable-market/">
+  🔗 Live Demo
+</a>
 
-### **Inplant Training — AIDAS Tech**
+</td>
 
-*Tidel Park, Coimbatore*
+<td width="50%">
 
-* Gained hands-on experience in data analysis using Excel
+<h3>🍅 Tomato Website</h3>
 
-### **🤖 Internship — Training Trains**
+<p>
+Modern React-based street food website featuring rolls and
+popular snacks with responsive UI.
+</p>
 
-*Jun 2023 – Jly 2025, Erode*
-* Artificial Intelligence
-Completed AI fundamentals training covering machine learning
-concepts, tools, and real-world use cases.
+<a href="https://food-dev-teal.vercel.app/">
+  🔗 Live Demo
+</a>
 
----
+</td>
+</tr>
 
-## Projects
+<tr>
+<td width="50%">
 
-### **🔹VEGETABLE MARKET**
+<h3>✅ Django To-Do App</h3>
 
-* Developed a responsive Vegetable Market website using HTML, CSS, Bootstrap, and JavaScript.
-Implemented dynamic features and ensured cross-device compatibility with a user-friendly UI.
+<p>
+Task management application built using Django with
+add, update and delete functionality.
+</p>
 
-### **🔹TOMATO WEBSITE**
+<a href="https://thirumal092003.github.io/Todo/">
+  🔗 Live Demo
+</a>
 
-* Built a React-based street food website featuring rolls and popular snacks with a modern,
-responsive design. Focused on component-based architecture and smooth user interactions.
+</td>
 
-### **🔹TO-DO APPLICATION**
-* Built a task management To-Do application using Django, enabling users to add, update, and
-delete tasks. Focused on backend logic, database operations, and clean application structure.
+<td width="50%">
 
-### **🔹 Employee Productivity Enhancement — A Data-Driven Approach**
+<h3>🔐 Phishing Attack Detection</h3>
 
-* Analyzed productivity patterns to improve workforce efficiency
+<p>
+Machine learning project for detecting malicious and
+fake websites using SVM, Random Forest and Logistic Regression.
+</p>
 
-### **🔹 Phishing Attack Detection Using Machine Learning**
+</td>
+</tr>
+</table>
 
-* Built ML models (SVM, RF, LR, etc.) to identify fake/malicious websites
+<h2>📜 Certifications</h2>
 
----
+<ul>
+  <li>🏆 IBM — Coursera: Introduction to Web Development</li>
+  <li>🏆 Udemy: MySQL for Data Analytics & Business Intelligence</li>
+  <li>🏆 Infosys Springboard: Python Foundation</li>
+  <li>🏆 Infosys Springboard: AI Foundation</li>
+</ul>
 
-## Certifications
+<h2>🎓 Education</h2>
 
-* **IBM (Coursera)** — Intro to Web Development (HTML, CSS, JS)
-* **Udemy** — SQL for Data Analytics & BI
-* **Infosys Springboard** — Python Foundation, AI Foundation
+<p>
+<strong>B.Tech – Artificial Intelligence & Data Science</strong><br>
+KIT – Kalaignarkarunanidhi Institute of Technology<br>
+2021 – 2025 | Coimbatore<br>
+<strong>CGPA: 8.6 / 10</strong>
+</p>
 
----
+<h2>📊 GitHub Statistics</h2>
 
+<p align="center">
+  <img
+    src="https://github-readme-stats.vercel.app/api?username=thirumal092003&show_icons=true&theme=tokyonight&hide_border=true"
+    height="170"
+  />
+  <img
+    src="https://github-readme-streak-stats.herokuapp.com/?user=thirumal092003&theme=tokyonight&hide_border=true"
+    height="170"
+  />
+</p>
 
-## 🔗 Connect with Me
+<h2>📈 Most Used Languages</h2>
 
-* LinkedIn: [linkedin.com/in/thirumal-p-5234a9266](https://www.linkedin.com/in/thirumal-p-5234a9266/)
-* GitHub: [github.com/thirumal092003/thirumal092003](https://github.com/thirumal092003/thirumal092003)
+<p align="center">
+  <img
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=thirumal092003&layout=compact&theme=tokyonight&hide_border=true"
+  />
+</p>
 
----
+<hr>
 
-### *Thanks for visiting my profile! Feel free to explore my repositories and connect with me.*
+<h2 align="center">🤝 Let's Connect</h2>
+
+<p align="center">
+  <a href="mailto:thiru43006@gmail.com">📧 Email</a>
+  &nbsp; • &nbsp;
+  <a href="https://www.linkedin.com/in/thirumal-p-5234a9266/">💼 LinkedIn</a>
+  &nbsp; • &nbsp;
+  <a href="https://github.com/thirumal092003">💻 GitHub</a>
+</p>
+
+<h3 align="center">
+  💡 Build • Learn • Improve • Repeat
+</h3>
+
+<p align="center">
+  ⭐ Thanks for visiting my profile!
+</p>
